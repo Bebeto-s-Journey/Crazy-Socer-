@@ -1,0 +1,64 @@
+Spine.png
+size:1009,274
+filter:Linear,Linear
+BASSIN
+bounds:267,66,206,68
+offsets:3,1,211,69
+rotate:90
+BOUCHE
+bounds:649,22,106,50
+offsets:1,0,107,50
+CHEVEUX
+bounds:337,74,389,198
+offsets:2,3,393,204
+CORNEE DROITE
+bounds:267,2,79,62
+offsets:0,0,80,62
+CORNEE GAUCHE
+bounds:523,10,78,62
+offsets:1,0,79,62
+MAIN DROITE
+bounds:348,2,70,74
+offsets:2,2,75,78
+rotate:90
+MAIN GAUCHE
+bounds:757,3,79,71
+offsets:3,2,83,75
+NEZ
+bounds:728,75,27,25
+offsets:2,2,32,29
+rotate:90
+OREILLE DROITE
+bounds:472,8,49,64
+offsets:1,2,52,68
+OREILLE GAUCHE
+bounds:424,7,46,65
+offsets:2,2,50,69
+PIED DROIT
+bounds:843,152,164,120
+offsets:2,2,169,125
+PIED GAUCHE
+bounds:843,25,161,125
+offsets:3,2,167,130
+PUPILLE DROITE
+bounds:755,76,26,25
+offsets:1,1,28,27
+rotate:90
+PUPILLE GAUCHE
+bounds:782,76,26,25
+offsets:1,1,28,27
+rotate:90
+SOURCIL DROIT
+bounds:603,16,56,20
+offsets:4,1,61,23
+rotate:90
+SOURCIL GAUCHE
+bounds:625,21,51,22
+offsets:1,1,56,26
+rotate:90
+TETE
+bounds:2,6,263,266
+offsets:3,3,269,272
+TORSE
+bounds:728,104,168,113
+rotate:90
